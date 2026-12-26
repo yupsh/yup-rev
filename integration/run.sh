@@ -4,7 +4,7 @@
 #
 # parity_stdin INPUT       — yup-rev reading stdin must match util-linux `rev`.
 # parity_file  FILE...     — yup-rev reading file operands must match util-linux.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 sample='Hello World
